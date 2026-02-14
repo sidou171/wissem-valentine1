@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>For Wissem 💖</title>
+
+<style>
+body {
+margin: 0;
+padding: 0;
+text-align: center;
+font-family: Arial, sans-serif;
+background: linear-gradient(to bottom, #fff0f5, #ffe6f0);
+overflow: hidden;
+}
+
+h1 {
+margin-top: 80px;
+font-size: 30px;
+color: #333;
+}
+
+button {
+padding: 12px 25px;
+border-radius: 25px;
+border: none;
+margin: 15px;
+font-size: 18px;
+cursor: pointer;
+position: relative;
+}
+
+.yes {
+background-color: #ff4d6d;
+color: white;
+transition: 0.3s;
+}
+
+.no {
+background-color: #ddd;
+position: absolute;
+}
+
+.yes:hover {
+transform: scale(1.1);
+}
+
+img {
+width: 200px;
+border-radius: 20px;
+margin-top: 20px;
+box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+/* Hearts */
+.heart {
+position: fixed;
+color: #ff4d6d;
+font-size: 20px;
+animation: fall 4s linear infinite;
+}
+
+@keyframes fall {
+0% {transform: translateY(-10vh);}
+100% {transform: translateY(110vh);}
+}
+</style>
+</head>
+
+<body>
+
+<h1>Wissem, will you be my Valentine? 💘</h1>
+
+<!-- 🔥 Mets ici le lien de votre photo -->
+<img src= https://i.postimg.cc/HshcqJ0m/IMG-6528.jpg alt="Our Photo">
+
+<br>
+
+<button class="yes" onclick="love()">Yes 💕</button>
+<button class="no" id="noBtn">No 😢</button>
+
+<script>
+const noBtn = document.getElementById("noBtn");
+
+noBtn.addEventListener("mouseover", function() {
+  const x = Math.random() * window.innerWidth;
+  const y = Math.random() * window.innerHeight;
+  noBtn.style.left = x + "px";
+  noBtn.style.top = y + "px";
+});
+
+  function love() {
+  document.body.innerHTML = `
+  <div style="
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+  background:linear-gradient(to bottom,#fff0f5,#ffe6f0);
+  font-family:Arial;
+  text-align:center;
+  ">
+
+  <h1 style="
+  font-size:32px;
+  color:#ff4d6d;
+  margin-bottom:10px;
+  ">
+  Wissem ❤️ Sid Ali
+  </h1>
+
+  <p style="
+  font-size:18px;
+  color:#555;
+  letter-spacing:2px;
+  ">
+  Forever — 14 • 02 • 2026
+  </p>
+
+  </div>
+  `;
+}
+</script>
+
+</body>
+</html>
